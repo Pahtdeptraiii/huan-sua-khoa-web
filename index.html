@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huấn Sửa Khóa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    /* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f8f8;
+}
+
+/* CONTAINER */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* TOP BAR */
+.top-bar{
+    background:#111;
+    color:white;
+    padding:10px 0;
+    font-size:14px;
+}
+
+.top-bar .container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+/* HEADER */
+.header{
+    background:white;
+    padding:25px 0;
+}
+
+.header-content{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.logo img{
+    width:250px;
+    object-fit:cover;
+    border-radius: 30px;
+}
+
+.brand h1{
+    font-size:32px;
+    color:#111;
+    margin-bottom:8px;
+}
+
+.brand p{
+    color:#666;
+    font-size:16px;
+}
+
+/* NAVBAR */
+.navbar{
+    background:white;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.navbar ul li{
+    border-right:1px solid #eee;
+}
+
+.navbar ul li:last-child{
+    border-right:none;
+}
+
+.navbar ul li a{
+    display:block;
+    padding:18px 28px;
+    text-decoration:none;
+    color:#222;
+    font-weight:600;
+    transition:all .3s ease;
+}
+
+.navbar ul li a:hover{
+    background:#111;
+    color:white;
+    transform:translateY(-2px);
+}
+.call-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    background:#51df5d;
+    color:white;
+    text-decoration:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    font-size:28px;
+    box-shadow:0 3px 10px rgb(0, 0, 0.3);
+    animation: ring 1.5s infinite;
+}
+
+@keyframes ring{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .header-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .brand h1{
+        font-size:24px;
+    }
+
+    .navbar ul{
+        flex-direction:column;
+    }
+
+    .navbar ul li{
+        border-right:none;
+        border-bottom:1px solid #eee;
+    }
+}
+</style>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+           <a href="tel:0916173399" class="call-btn">📞</a>
+            <span>📍 32 Nguyễn Văn Trỗi, P. Rạch Giá, An Giang</span>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+
+            <div class="logo">
+                <img src="logo_huan.png" alt="Logo">
+            </div>
+
+            <div class="brand">
+                <h1>HUẤN SỬA KHÓA</h1>
+                <p>Sửa khoá các loại tận nơi - Hỗ trợ 24/7</p>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- MENU -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Trang Chủ</a></li>
+            <li><a href="#">Sửa Khóa Cửa</a></li>
+            <li><a href="#">Chìa Khóa Xe Máy</a></li>
+            <li><a href="#">Chìa Khóa Ô Tô</a></li>
+            <li><a href="#">Smart Key</a></li>
+            <li><a href="#">Khóa Tủ</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>
