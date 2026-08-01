@@ -6,183 +6,55 @@
     <title>Huấn Sửa Khóa</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<style>
-    /* RESET */
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
 
-body{
-    font-family:Arial, Helvetica, sans-serif;
-    background:#f8f8f8;
-}
-
-/* CONTAINER */
-.container{
-    width:90%;
-    max-width:1200px;
-    margin:auto;
-}
-
-/* TOP BAR */
-.top-bar{
-    background:#111;
-    color:white;
-    padding:10px 0;
-    font-size:14px;
-}
-
-.top-bar .container{
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:10px;
-}
-
-/* HEADER */
-.header{
-    background:white;
-    padding:25px 0;
-}
-
-.header-content{
-    display:flex;
-    align-items:center;
-    gap:25px;
-}
-
-.logo img{
-    width:250px;
-    object-fit:cover;
-    border-radius: 30px;
-}
-
-.brand h1{
-    font-size:32px;
-    color:#111;
-    margin-bottom:8px;
-}
-
-.brand p{
-    color:#666;
-    font-size:16px;
-}
-
-/* NAVBAR */
-.navbar{
-    background:white;
-    box-shadow:0 3px 10px rgba(0,0,0,0.08);
-    position:sticky;
-    top:0;
-    z-index:100;
-}
-
-.navbar ul{
-    list-style:none;
-    display:flex;
-    justify-content:center;
-    flex-wrap:wrap;
-}
-
-.navbar ul li{
-    border-right:1px solid #eee;
-}
-
-.navbar ul li:last-child{
-    border-right:none;
-}
-
-.navbar ul li a{
-    display:block;
-    padding:18px 28px;
-    text-decoration:none;
-    color:#222;
-    font-weight:600;
-    transition:all .3s ease;
-}
-
-.navbar ul li a:hover{
-    background:#111;
-    color:white;
-    transform:translateY(-2px);
-}
-.call-btn{
-    position:fixed;
-    right:20px;
-    bottom:20px;
-    width:60px;
-    height:60px;
-    background:#51df5d;
-    color:white;
-    text-decoration:none;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    border-radius:50%;
-    font-size:28px;
-    box-shadow:0 3px 10px rgb(0, 0, 0.3);
-    animation: ring 1.5s infinite;
-}
-
-@keyframes ring{
-    0%{transform:scale(1);}
-    50%{transform:scale(1.1);}
-    100%{transform:scale(1);}
-}
-/* RESPONSIVE */
-@media(max-width:768px){
-
-    .header-content{
-        flex-direction:column;
-        text-align:center;
-    }
-
-    .brand h1{
-        font-size:24px;
-    }
-
-    .navbar ul{
-        flex-direction:column;
-    }
-
-    .navbar ul li{
-        border-right:none;
-        border-bottom:1px solid #eee;
-    }
-}
-</style>
 <body>
 
-    <!-- TOP BAR -->
-    <div class="top-bar">
-        <div class="container">
-           <a href="tel:0916173399" class="call-btn">📞</a>
+<div class="top-bar">
+        <div class="top-content">
+ 
+            <div class="top-trái">
+                 <a href="tel:0916173399" class="call-btn">📞</a>
             <span>📍 32 Nguyễn Văn Trỗi, P. Rạch Giá, An Giang</span>
+            </div>
+
+            <div class="top-phải">
+                ☎ 0916 173 399
+                ⏰ Phục vụ 24/7
+            </div>
         </div>
     </div>
 
-    <!-- HEADER -->
-    <header class="header">
-        <div class="container header-content">
+ <header class="header">
 
-            <div class="logo">
-                <img src="logo_huan.png" alt="Logo">
-            </div>
+<div class="container header-content">
 
-            <div class="brand">
-                <h1>HUẤN SỬA KHÓA</h1>
-                <p>Sửa khoá các loại tận nơi - Hỗ trợ 24/7</p>
-            </div>
+    <div class="logo">
+      <img src="logo.png">
+    </div>
 
-        </div>
-    </header>
+<div class="brand">
+<h1>HUẤN SỬA KHÓA</h1>
 
-    <!-- MENU -->
+<p>
+Huấn chuyên sửa khóa - Giải pháp cho mọi loại khóa!
+</p>
+
+</div>
+
+<div class="header-phone">
+
+<a href="tel:0916173399">
+📞 0916 173 399
+</a>
+
+</div>
+
+</div>
+
+</header>
     <nav class="navbar">
         <ul>
-            <li><a href="#">Trang Chủ</a></li>
+            <li><a href="index.html">Trang Chủ</a></li>
             <li><a href="#">Sửa Khóa Cửa</a></li>
             <li><a href="#">Chìa Khóa Xe Máy</a></li>
             <li><a href="#">Chìa Khóa Ô Tô</a></li>
@@ -190,6 +62,502 @@ body{
             <li><a href="#">Khóa Tủ</a></li>
         </ul>
     </nav>
+
+<section class="hero">
+
+<div class="container hero-content">
+
+<div class="hero-left">
+
+<span class="hero-tag">
+
+🔑 DỊCH VỤ SỬA KHÓA TẬN NƠI
+
+</span>
+
+<h1>
+
+HUẤN SỬA KHÓA<br>
+
+RẠCH GIÁ
+
+</h1>
+
+<p>
+
+Chuyên sửa khóa cửa • Chìa khóa ô tô • Xe máy • Smart Key
+
+</p>
+
+<div class="hero-list">
+
+<div>✔ Có mặt nhanh</div>
+
+<div>✔ Hỗ trợ tận nơi</div>
+
+<div>✔ Phục vụ 24/7</div>
+
+</div>
+
+<div class="hero-btn">
+
+     
+     <a href="tel:0916173399">
+      📞 GỌI NGAY 
+    </a>
+
+    <a href="#">
+    XEM DỊCH VỤ
+    </a>
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img src="mat-tien.png">
+
+</div>
+</div>
+</section>
+
+
+<section class="about">
+
+    <div class="container">
+
+        <div class="about-title">
+
+        <span class="sub_title">
+           <span>🔑</span> 
+           <span>VỀ CHÚNG TÔI</span> 
+        </span>
+
+            <h2>
+
+Vì sao nên chọn
+<span>Huấn Sửa Khóa?</span>
+
+</h2>
+
+            <p>
+                Chúng tôi luôn đặt sự uy tín, chất lượng và tốc độ phục vụ lên hàng đầu.
+            </p>
+
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-left">
+
+                <img src="huan2.png" alt="Huấn sửa khóa">
+
+            </div>
+
+            <div class="about-right">
+                <h2>Hơn<span> 10 năm</span> cùng khách hàng
+                tại Rạch Giá</h2>
+                <h3>Đơn vị sửa khóa uy tín tại Rạch Giá</h3>
+
+                <p>
+                    Huấn Sửa Khóa chuyên sửa khóa cửa, làm chìa khóa xe máy,
+                    chìa khóa ô tô, Smart Key và nhiều loại khóa khác.
+                    Với đầy đủ thiết bị chuyên dụng cùng kinh nghiệm thực tế,
+                    chúng tôi luôn mang đến giải pháp nhanh chóng và an toàn
+                    cho khách hàng.
+                </p>
+
+                <div class="about-list">
+
+                    <div>✔ Có mặt nhanh tại Rạch Giá</div>
+
+                    <div>✔ Thiết bị hiện đại</div>
+
+                    <div>✔ Hỗ trợ tận nơi 24/7</div>
+
+                    <div>✔ Giá cả minh bạch</div>
+
+                </div>
+
+                <a href="https://maps.app.goo.gl/MjPdVhGMkyZMouYS6" target="_blank" class="about-btn">
+
+                    📍 XEM GOOGLE MAPS
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="services">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="sub_title">🔧 DỊCH VỤ</span>
+
+            <h2>
+                Dịch vụ sửa khóa tại <span>Rạch Giá - An Giang</span>
+            </h2>
+
+            <p>
+                Huấn Sửa Khóa cung cấp đầy đủ các dịch vụ sửa khóa, làm chìa khóa
+                và Smart Key tận nơi với thời gian có mặt nhanh, phục vụ 24/7.
+            </p>
+
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card">
+
+                <div class="icon">🔐</div>
+
+                <h3>Sửa khóa cửa tại Rạch Giá</h3>
+
+                <p>
+                    Mở khóa cửa bị kẹt, thay ổ khóa, sửa khóa tay gạt,
+                    khóa cửa gỗ, cửa nhôm kính và cửa cuốn tận nơi.
+                </p>
+
+                <a href="#">Xem chi tiết →</a>
+
+            </article>
+
+            <article class="service-card">
+
+                <div class="icon">🛵</div>
+
+                <h3>Làm chìa khóa xe máy</h3>
+
+                <p>
+                    Làm mới, sao chép chìa khóa xe Honda, Yamaha,
+                    Suzuki, SYM và nhiều dòng xe khác.
+                </p>
+
+                <a href="#">Xem chi tiết →</a>
+
+            </article>
+
+            <article class="service-card">
+
+                <div class="icon">🚗</div>
+
+                <h3>Làm chìa khóa ô tô</h3>
+
+                <p>
+                    Lập trình remote, Smart Key, mở khóa ô tô,
+                    sao chép chìa khóa các dòng xe phổ biến.
+                </p>
+
+                <a href="#">Xem chi tiết →</a>
+
+            </article>
+
+            <article class="service-card">
+
+                <div class="icon">📡</div>
+
+                <h3>Sửa Smart Key</h3>
+
+                <p>
+                    Cài đặt Smart Key, sửa lỗi remote,
+                    thay pin, đồng bộ chìa khóa nhanh chóng.
+                </p>
+
+                <a href="#">Xem chi tiết →</a>
+
+            </article>
+
+            <article class="service-card">
+
+                <div class="icon">🗄️</div>
+
+                <h3>Sửa khóa tủ - két sắt</h3>
+
+                <p>
+                    Mở khóa tủ hồ sơ, két sắt,
+                    thay ổ khóa và sửa khóa văn phòng tận nơi.
+                </p>
+
+                <a href="#">Xem chi tiết →</a>
+
+            </article>
+
+            <article class="service-card">
+
+                <div class="icon">🏠</div>
+
+                <h3>Dịch vụ sửa khóa tận nơi 24/7</h3>
+
+                <p>
+                    Phục vụ nhanh tại Rạch Giá và khu vực lân cận,
+                    hỗ trợ cả ban đêm và ngày lễ.
+                </p>
+
+                <a href="tel:0916173399">📞 Gọi ngay</a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="workspace">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="sub_title">
+                🔧 XƯỞNG LÀM VIỆC
+            </span>
+
+            <h2>
+                Cửa hàng sửa khóa chuyên nghiệp tại
+                <span>Rạch Giá</span>
+            </h2>
+
+            <p>
+                Không chỉ sửa khóa tận nơi, Huấn Sửa Khóa còn sở hữu cửa hàng
+                với đầy đủ thiết bị chuyên dụng, kho chìa khóa và máy lập trình
+                Smart Key hiện đại.
+            </p>
+
+        </div>
+
+
+        <div class="workspace-content">
+
+            <div class="workspace-left">
+
+                <img src="mat-tien.png" alt="Cửa hàng Huấn Sửa Khóa">
+
+            </div>
+
+            <div class="workspace-right">
+
+                <h3>
+                    Vì sao khách hàng luôn yên tâm?
+                </h3>
+
+                <p>
+                    Chúng tôi đầu tư đầy đủ máy cắt chìa, máy lập trình Smart Key,
+                    kho linh kiện và thiết bị sửa khóa chuyên dụng để xử lý nhanh
+                    hầu hết các loại khóa cửa, xe máy và ô tô.
+                </p>
+
+                <div class="workspace-list">
+
+                    <div>✔ Cửa hàng hoạt động trực tiếp tại Rạch Giá</div>
+
+                    <div>✔ Kho phôi chìa hàng trăm mẫu</div>
+
+                    <div>✔ Máy lập trình Smart Key hiện đại</div>
+
+                    <div>✔ Thiết bị sửa khóa chuyên dụng</div>
+
+                    <div>✔ Hỗ trợ tận nơi 24/7</div>
+
+                    <div>✔ Báo giá rõ ràng trước khi làm</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="workspace-gallery">
+
+            <div class="gallery-item">
+                <img src="huan2.png">
+                <h4>Thợ đang sửa Smart Key</h4>
+            </div>
+
+            <div class="gallery-item">
+                <img src="khay_chia2.png">
+                <h4>Kho phụ kiện & linh kiện</h4>
+            </div>
+
+            <div class="gallery-item">
+                <img src="khoa_oto.png">
+                <h4>Kho chìa khoá & remote ô tô </h4>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="equipment">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="sub_title">
+<span>⚙️</span>
+<span>THIẾT BỊ CHUYÊN DỤNG</span>
+</span>
+
+<h2>
+Thiết bị hiện đại - Làm việc nhanh và chính xác
+</h2>
+
+<p>
+Huấn Sửa Khóa đầu tư đầy đủ máy móc chuyên dụng giúp xử lý nhanh mọi loại khóa cửa, khóa xe máy, Smart Key và chìa khóa ô tô.
+</p>
+
+</div>
+
+<div class="equipment-content">
+
+<div class="equipment-image">
+
+<img src="thiet_bi.png" alt="Thiết bị sửa khóa">
+
+</div>
+
+<div class="equipment-text">
+
+<div class="equipment-item">
+<h3>🔑 Máy cắt chìa Laser</h3>
+<p>Cắt chìa chính xác, nhanh chóng.</p>
+</div>
+
+<div class="equipment-item">
+<h3>🚗 Máy lập trình Smart Key</h3>
+<p>Hỗ trợ nhiều dòng xe Honda, Yamaha, Toyota...</p>
+</div>
+
+<div class="equipment-item">
+<h3>📡 Máy đọc Remote ô tô</h3>
+<p>Lập trình và đồng bộ remote hiện đại.</p>
+</div>
+
+<div class="equipment-item">
+<h3>🧰 Kho linh kiện lớn</h3>
+<p>Luôn có sẵn remote, phôi chìa và phụ kiện.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="process">
+
+<div class="container">
+
+<div class="section-title">
+
+<span class="sub_title">
+<span>📋</span>
+<span>QUY TRÌNH LÀM VIỆC</span>
+</span>
+
+<h2>
+<span>6 Bước</span> phục vụ khách hàng
+</h2>
+
+<p>
+Nhanh chóng - Minh bạch - Chuyên nghiệp
+</p>
+
+</div>
+
+<div class="process-line">
+
+<div class="step">
+
+<div class="circle">📞</div>
+
+<h3>Liên hệ</h3>
+
+<p>Khách hàng gọi hoặc nhắn Zalo.</p>
+
+</div>
+
+<div class="arrow">➜</div>
+
+<div class="step">
+
+<div class="circle">🚗</div>
+
+<h3>Có mặt</h3>
+
+<p>Di chuyển tận nơi tại Rạch Giá.</p>
+
+</div>
+
+<div class="arrow">➜</div>
+
+<div class="step">
+
+<div class="circle">🔍</div>
+
+<h3>Kiểm tra</h3>
+
+<p>Xác định tình trạng khóa.</p>
+
+</div>
+
+<div class="arrow">➜</div>
+
+<div class="step">
+
+<div class="circle">💰</div>
+
+<h3>Báo giá</h3>
+
+<p>Thống nhất chi phí trước khi làm.</p>
+
+</div>
+
+<div class="arrow">➜</div>
+
+<div class="step">
+
+<div class="circle">🔧</div>
+
+<h3>Sửa chữa</h3>
+
+<p>Tiến hành sửa hoặc làm chìa.</p>
+
+</div>
+
+<div class="arrow">➜</div>
+
+<div class="step">
+
+<div class="circle">✅</div>
+
+<h3>Bàn giao</h3>
+
+<p>Kiểm tra và hướng dẫn sử dụng.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
 
 </body>
 </html>
